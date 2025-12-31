@@ -1,0 +1,319 @@
+/* General Reset */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: rgb(240, 240, 240);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-image: url(../img/shop.png);
+    background-position: center;
+    font-family: "Poppins", sans-serif;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* About Section Styling */
+.about  {
+    background-color: #f9f9f9;
+    padding: 60px 20px;
+    margin: 30px auto;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.knowus {
+    max-width: 800px;
+    margin: 0 auto;
+    text-align: left;
+}
+
+.about-title {
+    font-size: 2.8rem;
+    color: #2c3e50;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.about-description {
+    font-size: 1.2rem;
+    color: #34495e;
+    margin: 15px 0;
+    text-align: justify;
+}
+
+.about-list {
+    list-style: circle;
+    margin-left: 40px;
+    margin-bottom: 20px;
+    color: #34495e;
+    font-size: 1rem;
+}
+
+.about-list li {
+    margin-bottom: 10px;
+}
+
+.cta-button {
+    background-color: #e74c3c;
+    color: white;
+    border: none;
+    padding: 10px 20px; /* Reduced padding for a smaller size */
+    border-radius: 4px; /* Slightly smaller border radius for a clean look */
+    font-size: 1rem; /* Reduced font size for a compact style */
+    text-decoration: none; /* Removes underline */
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    display: inline-block; /* Aligns button neatly */
+    margin: 15px auto; /* Adjusted margin for proportion */
+}
+
+.cta-button:hover {
+    background-color: #c0392b;
+    transform: scale(1.03); /* Slight scaling for a sweet hover effect */
+}
+
+
+/* Image Section */
+.image {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1000px;
+    margin: 50px auto 30px;
+    padding: 20px;
+    border-radius: 8px;
+    background: #ffffff;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.image > img {
+    width: 60%;
+    border-radius: 10px;
+}
+
+.who {
+    background-color: #2c3e50;
+    color: white;
+    padding: 40px 50px; /* Added horizontal padding for better spacing */
+    border-radius: 8px;
+    text-align: left;
+    flex-shrink: 0;
+    width: 100%;
+    margin: 30px auto; /* Added margin for spacing outside the container */
+    max-width: 900px; /* Limit the width for better readability */
+}
+
+.who > h1 {
+    margin-bottom: 25px; /* Increased margin for better spacing between heading and text */
+    font-size: 3rem; /* Large font size for the main title */
+}
+
+.who > h2 {
+    font-size: 2rem; /* Slightly larger subheadings */
+    margin-top: 30px; /* Added space before each new section */
+    margin-bottom: 15px; /* Added space below subheadings */
+}
+
+.who > p {
+    font-size: 1.4rem; /* Bigger text for easier reading */
+    line-height: 1.8; /* Increased line height for better readability */
+    margin-bottom: 20px; /* Space between paragraphs */
+}
+
+.who ul {
+    padding-left: 20px; /* Indentation for list items */
+    margin-bottom: 20px; /* Added margin for spacing after the list */
+}
+
+.who ul li {
+    font-size: 1.3rem; /* Slightly larger font size for list items */
+    margin-bottom: 15px; /* Added space between list items */
+}
+
+
+
+/* Contact Us Section */
+.contact-us {
+    padding: 60px 20px;
+    background-color: #ffffff;
+    margin: 30px auto;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    flex-direction:column ;
+}
+
+.contact-us h1 {
+    font-size: 2.4rem;
+    margin-bottom: 20px;
+    color: #2c3e50;
+    text-align: center;
+}
+
+.contact-us p {
+    font-size: 1.2rem;
+    margin-bottom: 20px;
+    color: #34495e;
+    text-align: center;
+}
+
+.contact-info p {
+    font-size: 1rem;
+    margin: 5px 0;
+    color: #555;
+    text-align: center;
+}
+
+.contact-info a {
+    color: #3498db;
+    text-decoration: none;
+    text-align: center;
+}
+
+.contact-info a:hover {
+    text-decoration: underline;
+    text-align: center;
+}
+
+/* Map */
+.map {
+    width: 100%;
+    max-width: 800px;
+    margin: 20px auto;
+    border: 2px solid #ccc;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+/* Footer Styles */
+.footer {
+    background-color: white;
+    display: flex;
+    justify-content: space-around;
+    padding: 40px 0;
+    margin-top: 30px;
+    border-top: 2px solid #ddd; /* Adds a border at the top of the footer */
+    text-align: center;
+}
+
+.footertext {
+    text-align: center;
+}
+
+.footertext > h1 {
+    font-size: 1.8rem;
+    margin-bottom: 10px;
+}
+
+.footertext > h4 {
+    margin-bottom: 10px;
+}
+
+.footertext > p {
+    font-size: 1rem;
+    margin: 5px 0;
+}
+
+.footertext a {
+    color: white;
+    margin: 0 10px;
+    font-size: 1.2rem;
+    transition: color 0.3s ease;
+}
+
+.footertext a:hover {
+    color: #e74c3c;
+}
+.navbar {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    left: 0;
+    border-bottom: 1px solid;
+    background: rgba(0, 0, 0 , 0.6);
+    backdrop-filter: blur(5px);
+    z-index: 999;
+}
+
+.navdiv {
+    width: 90%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px;
+}
+
+/* Logo Styling */
+.logo {
+    display: flex;
+    align-items: center;
+}
+
+.logo-img {
+    height: 50px;
+    width: auto;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.nav-links li {
+    display: inline;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    padding: 12px 16px;
+    font-size: 16px;
+    transition: background 0.3s ease;
+}
+
+.nav-links a:hover {
+    background-color: grey;
+    border-radius: 5px;
+}
+.link{
+    cursor: pointer;
+}
+
+.nav-buttons {
+    display: flex;
+    gap: 10px;
+}
+.user i {
+    color: white; /* Change the color of the user icon to white */
+    font-size: 20px; /* Optional: Adjust icon size */
+    transition: color 0.3s ease; /* Optional: Transition effect on hover */
+}
+
+.user i:hover {
+    color: lightgray; /* Optional: Change color on hover for better visibility */
+}
+
+.btn {
+    color: white; /* Button text color */
+    background-color: red;
+    text-decoration: none;
+    padding: 8px 15px; /* Button padding */
+    border-radius: 20px;
+    font-size: 14px; /* Button font size */
+    transition: background-color 0.3s ease; /* Transition effect for hover */
+}
+
+.btn:hover {
+    background-color: darkred; /* Darker color on hover */
+}

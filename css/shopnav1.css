@@ -1,0 +1,272 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+.navbar {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    left: 0;
+    border-bottom: 1px solid;
+    background: rgba(0, 0, 0, 0.6);
+    backdrop-filter: blur(5px);
+    z-index: 999;
+}
+
+.navdiv {
+    width: 90%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.nav-links a {
+    font-family: 'Poppins', sans-serif;
+    color: white;
+    text-decoration: none;
+    padding: 8px 16px;
+    font-size: 17px;
+    transition: background 0.3s ease;
+}
+
+.nav-links a:hover {
+    background-color: grey;
+    border-radius: 5px;
+}
+
+.nav-buttons {
+    display: flex;
+    gap: 10px;
+}
+
+.nav-buttons .btn {
+    color: white;
+    background-color: red;
+    text-decoration: none;
+    padding: 10px 20px;
+    border-radius: 20px;
+    font-size: 16px;
+    transition: background-color 0.3s ease;
+}
+
+.nav-buttons .btn:hover {
+    background-color: darkred;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+}
+
+.logo-img {
+    height: 50px;
+    width: auto;
+}
+
+.nav-links li {
+    display: inline;
+}
+
+.card label {
+    color: black; /* Set label text color to white */
+    font-size: 16px;
+}
+
+.user i {
+    font-size: 24px;
+    color: white;
+}
+
+.nav-buttons {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.nav-buttons .btn {
+    margin-left: 10px;
+}
+
+.footer {
+    background-color: white;
+    display: flex;
+    justify-content: space-around;
+    padding: 40px 0;
+    margin-top: 30px;
+    border-top: 2px solid black;
+}
+
+.footertext {
+    text-align: center;
+}
+
+.footertext > h1 {
+    color: black;
+    font-size: 1.8rem;
+    margin-bottom: 10px;
+}
+
+.footertext > h4 {
+    margin-bottom: 10px;
+}
+
+.footertext > p {
+    font-size: 1rem;
+    margin: 5px 0;
+}
+
+.footertext a {
+    color: black;
+    margin: 0 10px;
+    font-size: 1.2rem;
+    transition: color 0.3s ease;
+}
+
+.footertext a:hover {
+    color: #e74c3c;
+}
+
+/* Media Queries for Responsiveness */
+
+/* Mobile devices (width up to 480px) */
+@media (max-width: 480px) {
+    .navdiv {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .nav-links {
+        flex-direction: column;
+        gap: 10px;
+        padding: 10px 0;
+    }
+
+    .nav-links a {
+        padding: 6px 12px;
+        font-size: 14px;
+    }
+
+    .navbar {
+        padding: 10px;
+    }
+
+    .logo-img {
+        height: 40px;
+    }
+
+    .footer {
+        flex-direction: column;
+        align-items: center;
+        padding: 20px 0;
+    }
+
+    .footertext > h1 {
+        font-size: 1.5rem;
+    }
+
+    .footertext > h4 {
+        font-size: 1rem;
+    }
+
+    .footertext > p {
+        font-size: 0.9rem;
+    }
+
+    .footertext a {
+        font-size: 1rem;
+    }
+}
+
+/* Tablets (width up to 768px) */
+@media (max-width: 768px) {
+    .navdiv {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .nav-links {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .nav-links a {
+        padding: 8px 16px;
+        font-size: 16px;
+    }
+
+    .logo-img {
+        height: 45px;
+    }
+
+    .footer {
+        flex-direction: column;
+        padding: 30px 0;
+    }
+
+    .footertext > h1 {
+        font-size: 1.7rem;
+    }
+
+    .footertext > h4 {
+        font-size: 1.1rem;
+    }
+
+    .footertext > p {
+        font-size: 0.95rem;
+    }
+
+    .footertext a {
+        font-size: 1.1rem;
+    }
+}
+
+/* Large Tablets and Small Desktops (width up to 1024px) */
+@media (max-width: 1024px) {
+    .navdiv {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .nav-links {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .nav-links a {
+        padding: 8px 16px;
+        font-size: 18px;
+    }
+
+    .logo-img {
+        height: 50px;
+    }
+
+    .footer {
+        flex-direction: column;
+        padding: 40px 0;
+    }
+
+    .footertext > h1 {
+        font-size: 1.8rem;
+    }
+
+    .footertext > h4 {
+        font-size: 1.2rem;
+    }
+
+    .footertext > p {
+        font-size: 1rem;
+    }
+
+    .footertext a {
+        font-size: 1.2rem;
+    }
+}

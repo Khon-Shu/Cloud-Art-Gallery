@@ -1,0 +1,196 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600;700;800;900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* General body styling */
+body {
+    background-color: white;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-image: url(../img/shop3.png);
+    background-position: center;
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+/* Page title styling */
+h1 {
+    text-align: center;
+    color: black;
+    font-size: 28px;
+    margin-top: 30px;
+    margin-bottom: 20px;
+}
+
+/* Order container styling */
+.order-container {
+    width: 90%;
+    margin: 20px auto;
+    background: rgba(0, 0, 0, 0.7); /* Slightly darker background for better contrast */
+    border-radius: 12px; /* Rounded corners */
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.5); /* Stronger shadow for depth */
+    padding: 25px; /* More padding for better spacing */
+    color: white; /* Text color improved */
+}
+
+/* Order details heading */
+.order-details h3 {
+    margin: 10px 0;
+    font-size: 22px;
+    color: lightgreen;
+}
+
+/* Order details information */
+.order-details p {
+    margin: 5px 0;
+    color: black;
+}
+
+/* Table styling for order items */
+.order-container table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    background-color: white;
+    color: black;
+    border-radius: 8px; /* Rounded corners */
+    overflow: hidden; /* Prevents border issues */
+}
+
+.order-container table th,
+.order-container table td {
+    border: 1px solid white;
+    text-align: center;
+    padding: 12px; /* More padding for better spacing */
+    color: black;
+}
+
+.order-container table th {
+    background-color: black;
+    color: white;
+    font-size: 18px; /* Slightly larger font */
+}
+
+.order-container table td img {
+    max-width: 80px; /* Adjusted image size */
+    height: auto;
+    border-radius: 8px; /* Rounded corners */
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3); /* Soft shadow */
+}
+
+/* Grand Total Styling */
+h3 {
+    font-size: 22px;
+    font-weight: bold;
+    text-align: center;
+    margin-top: 20px;
+    color: lightgreen;
+}
+
+/* Pay with Khalti Button (Green) */
+#khalti-payment {
+    display: block;
+    width: 100%;
+    max-width: 200px;
+    height: 40px;
+    background-color: #28a745; /* Green color */
+    color: white;
+    border: none;
+    border-radius: 20px;
+    font-size: 16px;
+    cursor: pointer;
+    margin: 20px auto;
+    text-align: center;
+    transition: background-color 0.3s ease, transform 0.2s ease-in-out;
+}
+
+#khalti-payment:hover {
+    background-color: #218838; /* Darker green on hover */
+    transform: scale(1.05);
+}
+
+/* Cancel button styling */
+.cancel-btn {
+    display: inline-block;
+    background-color: red;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 20px;
+    font-size: 16px;
+    cursor: pointer;
+    margin-top: 10px;
+    text-align: center;
+    transition: background-color 0.3s ease;
+}
+
+.cancel-btn:hover {
+    background-color: darkred;
+}
+
+/* Horizontal line styling between orders */
+hr {
+    border: none;
+    height: 1px;
+    background-color: grey;
+    margin: 20px 0;
+}
+
+/* Logo styling */
+.logo {
+    display: flex;
+    align-items: center;
+}
+
+.logo-img {
+    height: 80px; /* Adjust the height for a larger logo */
+    width: auto; /* Maintain aspect ratio */
+    margin-right: 10px; /* Add spacing between the logo and text, if applicable */
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .order-container table th,
+    .order-container table td {
+        font-size: 14px;
+    }
+
+    .cancel-btn {
+        font-size: 14px;
+        padding: 8px 16px;
+    }
+
+    #khalti-payment {
+        max-width: 180px;
+        height: 38px;
+        font-size: 14px;
+    }
+}
+
+@media (max-width: 480px) {
+    .order-container {
+        padding: 15px;
+    }
+
+    .order-container table th,
+    .order-container table td {
+        font-size: 12px;
+    }
+
+    .cancel-btn {
+        font-size: 12px;
+        padding: 6px 12px;
+    }
+
+    #khalti-payment {
+        max-width: 160px;
+        height: 36px;
+        font-size: 12px;
+    }
+}
+

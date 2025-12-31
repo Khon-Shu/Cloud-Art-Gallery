@@ -1,0 +1,108 @@
+/* Global Styles */
+body {
+    font-family: "Poppins", sans-serif;
+    background-color: #f8f9fa;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 0;
+    padding: 20px;
+}
+
+/* Main Content Container */
+.container {
+    width: 100%;
+    max-width: 600px;
+    margin-top: 20px; /* Ensures navbar stays at the top */
+    padding: 15px;
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+    transition: transform 0.3s ease-in-out;
+}
+
+.container:hover {
+    transform: scale(1.02);
+}
+
+/* Head Title */
+h1 {
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 15px;
+    text-align: center;
+    color: #333;
+}
+
+/* Order Table Styles */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 15px;
+    background-color: #fff;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+table th, table td {
+    text-align: center;
+    padding: 8px;
+    border: 1px solid #ddd;
+}
+
+table th {
+    background-color: #007bff;
+    color: white;
+    font-weight: bold;
+}
+
+table td img {
+    width: 70px;
+    height: auto;
+    border-radius: 6px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* Grand Total Styling */
+h3 {
+    font-size: 20px;
+    font-weight: bold;
+    text-align: center;
+    margin-top: 15px;
+    color: #28a745;
+}
+
+/* Button Styling */
+button {
+    width: 150px; /* Smaller width */
+    height: 35px; /* Smaller height */
+    font-size: 14px; /* Smaller text */
+    font-weight: bold;
+    cursor: pointer;
+    border: none;
+    border-radius: 18px;
+    transition: background-color 0.3s ease, transform 0.2s ease-in-out;
+}
+
+/* Confirm Order Button (Red) */
+button[type="submit"] {
+    background-color: red;
+    color: white;
+}
+
+button[type="submit"]:hover {
+    background-color: darkred;
+    transform: scale(1.05);
+}
+
+/* Khalti Payment Button (Green) */
+#khalti-payment {
+    background-color: #28a745;
+    color: white;
+    margin-top: 8px;
+}
+
+#khalti-payment:hover {
+    background-color: #218838;
+    transform: scale(1.05);
+}

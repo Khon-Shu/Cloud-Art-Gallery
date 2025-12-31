@@ -1,0 +1,239 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4; /* Light background for contrast */
+}
+
+/* Cart Container Styles */
+.cart-container {
+    background-color: white; /* White background for cart */
+    padding: 20px;
+    border-radius: 20px; /* Rounded corners */
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1); /* Subtle shadow */
+    margin-top: 20px; /* Spacing above the cart */
+    max-width: 800px; /* Make the cart container smaller */
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* Cart Title */
+h1 {
+    text-align: center; /* Center the title */
+    color: #333; /* Darker text for contrast */
+}
+
+/* Table Styles */
+table {
+    width: 100%; /* Full width table */
+    border-collapse: collapse; /* Remove gaps between cells */
+}
+
+th, td {
+    padding: 10px; /* Cell padding */
+    text-align: left; /* Left align text */
+    border-bottom: 1px solid #ddd; /* Light gray bottom border */
+}
+
+th {
+    background-color: #f2f2f2; /* Light gray header */
+    font-weight: bold; /* Bold text for header */
+}
+
+/* Product Image Styles */
+td img {
+    width: 100px; /* Fixed width for product images */
+    height: auto; /* Maintain aspect ratio */
+    border-radius: 5px; /* Rounded corners for images */
+}
+
+/* Button Styles */
+button {
+    background-color: red; /* Red button for removing items */
+    color: white;
+    border-radius: 30px;
+    border: none;
+    padding: 8px 20px;
+    font-family: 'poppins','sans-seriff';
+    font-size: 18px;
+    cursor: pointer; /* Pointer cursor on hover */
+    transition: background-color 0.3s; /* Smooth transition */
+}
+
+button:hover {
+    background-color: #c0392b; /* Darker red on hover */
+}
+
+/* Payment Button at the Bottom */
+.payment {
+    display: flex;
+    justify-content: flex-end; /* Align payment button to the right */
+    margin-top: 20px; /* Add space above the payment button */
+}
+
+.payment button {
+    font-family: 'poppins', sans-serif;
+    background-color: #4CAF50; /* Green button */
+    border-radius: 20px;
+    padding: 8px 20px;
+    color: white;
+    border: none;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+.payment button:hover {
+    background-color: #45a049; /* Darker green on hover */
+}
+
+/* Empty Cart Message */
+p {
+    text-align: center; /* Centered message */
+    color: #666; /* Gray text */
+}
+
+/* User Icon */
+.user i {
+    font-size: 24px; /* Increase font size for larger icon */
+    color: white; /* Ensure icon color matches other navbar elements */
+}
+
+.nav-buttons {
+    display: flex;
+    align-items: center;
+    gap: 20px; /* Adjust the gap as needed */
+}
+
+.nav-buttons .btn {
+    margin-left: 10px; /* Optional: Adds additional space specifically for the Log Out button */
+}
+
+/* Media Queries for Responsiveness */
+
+/* Mobile View (max-width: 480px) */
+@media (max-width: 480px) {
+    .cart-container {
+        padding: 15px; /* Reduced padding on smaller screens */
+        margin-top: 10px; /* Reduce the margin on smaller screens */
+        max-width: 100%; /* Make the cart container take full width */
+    }
+
+    h1 {
+        font-size: 1.8rem; /* Smaller font for title */
+    }
+
+    table {
+        font-size: 14px; /* Smaller font size for table content */
+    }
+
+    td img {
+        width: 80px; /* Smaller product images */
+    }
+
+    button {
+        padding: 6px 15px; /* Smaller button padding */
+        font-size: 16px; /* Smaller font size */
+    }
+
+    .payment button {
+        padding: 6px 15px; /* Smaller button padding */
+        font-size: 16px; /* Smaller font size */
+    }
+}
+
+/* Tablet View (max-width: 768px) */
+@media (max-width: 768px) {
+    .cart-container {
+        padding: 15px; /* Reduced padding */
+        margin-top: 20px; /* Keep margin-top */
+        max-width: 90%; /* Make the cart container almost full-width */
+    }
+
+    h1 {
+        font-size: 2rem; /* Slightly larger title for tablets */
+    }
+
+    table {
+        font-size: 16px; /* Adjust table font size */
+    }
+
+    td img {
+        width: 90px; /* Slightly larger images for tablets */
+    }
+
+    button {
+        padding: 8px 18px; /* Slightly larger buttons */
+        font-size: 17px;
+    }
+
+    .payment button {
+        padding: 8px 18px; /* Slightly larger payment button */
+        font-size: 17px;
+    }
+}
+
+/* Larger Tablets/Small Desktops (max-width: 1024px) */
+@media (max-width: 1024px) {
+    .cart-container {
+        max-width: 90%; /* Increase width on larger tablets and small desktops */
+    }
+
+    h1 {
+        font-size: 2.2rem; /* Adjust title size for larger screens */
+    }
+
+    table {
+        font-size: 18px; /* Adjust table font size */
+    }
+
+    td img {
+        width: 100px; /* Standard image size */
+    }
+
+    button {
+        padding: 8px 20px; /* Standard button size */
+        font-size: 18px;
+    }
+
+    .payment button {
+        padding: 8px 20px; /* Standard payment button size */
+        font-size: 18px;
+    }
+}
+
+/* Desktop View (min-width: 1025px) */
+@media (min-width: 1025px) {
+    .cart-container {
+        max-width: 800px; /* Keep the container fixed width */
+    }
+
+    h1 {
+        font-size: 2.5rem; /* Slightly larger title for desktop */
+    }
+
+    table {
+        font-size: 18px; /* Keep table font size */
+    }
+
+    td img {
+        width: 100px; /* Standard product image size */
+    }
+
+    button {
+        padding: 8px 20px; /* Standard button size */
+        font-size: 18px;
+    }
+
+    .payment button {
+        padding: 8px 20px; /* Standard payment button size */
+        font-size: 18px;
+    }
+}
